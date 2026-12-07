@@ -1,0 +1,1 @@
+low effort aoc 2026 solutions
